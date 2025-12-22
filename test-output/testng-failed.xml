@@ -5,9 +5,9 @@
     <classes>
       <class name="com.flipkart.FlipkartAutomation">
         <methods>
-          <include name="flipkartAutomationTest"/>
           <include name="tearDown"/>
           <include name="setUp"/>
+          <include name="flipkartTest"/>
         </methods>
       </class> <!-- com.flipkart.FlipkartAutomation -->
     </classes>
